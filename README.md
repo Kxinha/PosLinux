@@ -1,26 +1,23 @@
 # PosLinux
 
-![Texto alternativo](https://i.ibb.co/xtKtc278/Screenshot-20260506-193513.png)
+> **Archived:** succeeded by [Arch-Helper](https://github.com/Kxinha/Arch-Helper), which is actively maintained. The script still works.
 
-Com a migração massiva de usuários saindo do Windows e indo para o Linux, criei o **PosLinux**.
-O script tem a principal função de dar um ponto-de-partida para aqueles que tem muita dificuldade em mexer no Linux.
+![PosLinux main screen](https://i.ibb.co/xtKtc278/Screenshot-20260506-193513.png)
 
+With so many people moving from Windows to Linux, I made **PosLinux**: a starting point for users who find Linux hard to get into right after installing it.
 
-### O que ele consegue fazer❓
-- De inicio ele em sua tela inicial já puxa bastante informação, apresenta uma noção muito boa
-de como está a situação atual do Linux, verifica situação da **GPU**, **Kernels**, qual **Distro** usada, e se tiver rede mostra **IPV4** e **IPV6 (fe80)**.
-- Fornece funções como trocar de **Kernel**, Instalar Drivers da **GPU**, Verifica **Secure-Boot**, **UEFI** e na sessão programas oferece instalação completa de vários
-pacotes conhecidos que quase todo mundo usa, como **Discord**, **Telegram**, **Google-Chrome**, **Steam**, OBS, VLC entre muitos outros.
+### What can it do? ❓
+- The home screen gives a quick overview of the system: **GPU** status, **kernels**, which **distro** you run and, when online, your **IPv4** and **IPv6 (fe80)** addresses.
+- Switch **kernels**, install **GPU drivers**, check **Secure Boot** and **UEFI**, and install popular apps in one go: **Discord**, **Telegram**, **Google Chrome**, **Steam**, OBS, VLC and many more.
 
-## Compatibilidade com outras Distros
+## Distro compatibility
 
-- Script escrito em bash puro, ou seja, vai funcionar em qualquer distro.
-- Inicialmente iria funcionar somente em **Arch**, mas como alguns comandos são similares, resolvi criar functions
-  para que se adapte a qualquer distro que seja executada e facilite a vida de usuário comum.
-- Nem todas as distros estão adicionadas, como NixOs, Void, Badrock, FreeBSD, entre muitas outras.
-- Criei essa tabela de compatibilidade para você saber qual situação do Script em determinada distro.
+- Written in pure bash, so it runs on any distro.
+- It started as Arch-only, but since many commands are similar across distros, it now detects the distro and adapts.
+- Not every distro is covered (NixOS, Void, Bedrock, FreeBSD and others are not).
+- Current status per distro:
 
-| Distro | Compatibilidade |
+| Distro | Compatibility |
 |---|---:|
 | Arch Linux | ✅ 100% |
 | CachyOS | ✅ 97% |
@@ -42,14 +39,10 @@ pacotes conhecidos que quase todo mundo usa, como **Discord**, **Telegram**, **G
 | Rocky Linux | 🟡 72% |
 | AlmaLinux | 🟡 72% |
 
+## How to use ❓
+**Open a terminal and run** (any distro): 🚀
+```
+curl -fsSL https://raw.githubusercontent.com/Kxinha/PosLinux/main/poslinux.sh | bash
+```
 
-
-
-
-## Como utilizar❓
-**Apenas abra o terminal em sua máquina e execute:**  
-   - **Qualquer Distro**: 🚀
-     ```
-     curl -fsSL https://raw.githubusercontent.com/gabrielmf1998/PosLinux/main/poslinux.sh | bash
-     ```
-
+Note: the script's menus are in Portuguese.
