@@ -1,6 +1,6 @@
 # PosLinux
 
-> **Archived:** succeeded by [Arch-Helper](https://github.com/Kxinha/Arch-Helper), which is actively maintained. The script still works.
+> This repository is archived. For Arch Linux with KDE Plasma, see the newer [Arch-Helper](https://github.com/Kxinha/Arch-Helper).
 
 ![PosLinux main screen](https://i.ibb.co/xtKtc278/Screenshot-20260506-193513.png)
 
